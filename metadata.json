@@ -1,0 +1,8 @@
+{
+  "name": "MANUAL360 SMKTH",
+  "description": "Smart School Management \u0026 Knowledge Portal — SMK Teriang Hilir 2027. Satu Manual, Semua Maklumat, Satu Pusat Rujukan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
